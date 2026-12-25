@@ -1,2 +1,0 @@
-# Ahead-of-Time Optimizations
-
