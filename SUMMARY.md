@@ -2072,6 +2072,7 @@
         * [Performing Input and Output Operations Using the Java I/O API](interview-guide/technical/java-certification/oracle-become-a-java-se-25-developer-learning-path/performing-input-and-output-operations-using-the-java-i-o-api.md)
         * [Developing Applications with Localization Support](interview-guide/technical/java-certification/oracle-become-a-java-se-25-developer-learning-path/developing-applications-with-localization-support.md)
         * [Additional Concepts and Exam Topics](interview-guide/technical/java-certification/oracle-become-a-java-se-25-developer-learning-path/additional-concepts-and-exam-topics.md)
+        * [MCQ](interview-guide/technical/java-certification/oracle-become-a-java-se-25-developer-learning-path/mcq.md)
   * [General](interview-guide/general/README.md)
     * [Applicant Tracking System (ATS)](interview-guide/general/applicant-tracking-system-ats.md)
     * [General Interview Preparation Tips](interview-guide/general/general-interview-preparation-tips.md)
